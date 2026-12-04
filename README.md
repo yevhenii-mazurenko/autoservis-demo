@@ -7,4 +7,4 @@
 - **Языки:** SK / EN / UA / RU, переключаются кнопками или ссылкой `#en`, `#uk`, `#ru`.
 - **Стек:** один `index.html`, без библиотек и сборки. Иконки — свои SVG, без эмодзи.
 - **Форма** в демо ничего не отправляет. В настоящем проекте подключается к e-mail, Telegram/WhatsApp или Google Sheets.
-- **Живая версия:** пока не опубликовано.
+- **Живая версия:** https://yevhenii-mazurenko.github.io/autoservis-demo/ (GitHub Pages, автодеплой при push в main)
